@@ -1,0 +1,14 @@
+{
+  "name": "botanical",
+  "version": "1.0.0",
+  "description": "Just build it",
+  "main": "index.html",
+  "scripts": {
+    "style": "sass -w stylesheets/main.scss style.css"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "sass": "^1.90.0"
+  }
+}
